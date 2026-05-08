@@ -1,0 +1,114 @@
+<!--
+Projeto: Formulário Tech Conference
+Disciplina: Desenvolvimento Web Front-end | Turma: ADS
+Autor: Daniel Negrao Lordelo
+
+Descrição: Formulário HTML5.
+
+Data: 06/05/2026
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário Completo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Cadastro</h1>
+    </header>
+
+    <main>
+
+        <!-- Formulário de Cadastro -->
+        <section>
+            <p>Formulário de Cadastro</p>
+            <form id="formCadastro">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+                    <p>Este é um formulário de fieldset.</p>
+                    <p>Nome completo:</p>
+                    <input type="text" id="nome" name="Nome" required minlength="3" placeholder="Seu nome">
+                    <p>E-mail:</p>
+                    <input type="email" id="email" name="E-mail" required minlength="3" placeholder="Seu email">
+                    <p>Data de nascimento:</p>
+                    <input type="date" id="datanasc" name="Data Nascimento" required>
+                    <p>Informações</p>
+                    <legend>Gênero</legend>
+                    <label for="masc">Masculino</label>
+                    <input type="radio" name="Gênero" id="masc" value="masculino" required>
+                    <label for="fem">Feminino</label>
+                    <input type="radio" name="Gênero" id="fem" value="feminino" required>
+                    <label for="out">Outro</label>
+                    <input type="radio" name="Gênero" id="out" value="outro" required>
+                    <hr>
+                    <p>Interesses:</p>
+                    <label for="tecno">Tecnologia</label>
+                    <input type="checkbox" name="interesses" id="tecno" value="tecnologia">
+                    <label for="espor">Esportes</label>
+                    <input type="checkbox" name="interesses" id="espor" value="esportes">
+                    <label for="music">Música</label>
+                    <input type="checkbox" name="interesses" id="music" value="musica">
+                    <label for="jogo">Jogos</label>
+                    <input type="checkbox" name="interesses" id="jogo" value="jogos">
+                    <hr>
+                    <p>Estado:</p>
+                    <select name="Estado" id="estado">
+                        <option value="sp">São Paulo</option>
+                        <option value="pr">Paraná</option>
+                        <option value="sc">Santa Catarina</option>
+                    </select>
+                    <p>Mensagem:</p>
+                    <textarea name="Mensagem" id="mensagem"></textarea>
+                    <h2>Upload de imagem</h2>
+                    <form action="#" method="POST" enctype="multipart/form-data">
+                        <label for="arquivo">Selecione uma imagem:</label>
+                        <input type="file" id="arquivo" name="arquivo" accept=".png, .jpg, .jpeg" required>
+                        <br><br>
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpar</button>
+                    </form>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- Resultado será exibido aqui, não é necessário editar-->
+        <section>
+            <h2 id="sec-resultado">Resultado</h2>
+            <div id="resultado"></div>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 - Formulário Turma 01 ADS</p>
+
+        <nav aria-label="Documentações">
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                    alt="Documentação HTML" width="40">
+            </a>
+
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                    alt="Documentação CSS" width="40">
+            </a>
+
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                    alt="Documentação JavaScript" width="40">
+            </a>
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
